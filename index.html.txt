@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zero-Server Encrypted Chat</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 2rem auto; padding: 0 1rem; }
+    textarea, input { width: 100%; margin: 0.5rem 0; box-sizing: border-box; }
+    #chatBox { border: 1px solid #ccc; height: 250px; overflow-y: auto; padding: 10px; margin-bottom: 10px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <h2>P2P Encrypted Messenger</h2>
+  
+  <div id="setup">
+    <button id="createBtn">1. Start New Chat (Host)</button>
+    <p><strong>Your Connection Code (Send to Friend):</strong></p>
+    <textarea id="localCode" rows="4" readonly></textarea>
+    
+    <p><strong>Paste Friend's Code Here:</strong></p>
+    <textarea id="remoteCode" rows="4"></textarea>
+    <button id="connectBtn">2. Connect</button>
+  </div>
+
+  <div id="chatArea" class="hidden">
+    <div id="chatBox"></div>
+    <input type="text" id="msgInput" placeholder="Type an encrypted message..." />
+    <button id="sendBtn">Send</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
